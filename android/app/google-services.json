@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549381946573",
+    "project_id": "fir-book-280a4",
+    "storage_bucket": "fir-book-280a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549381946573:android:fcdc850cc9b0f422cc7d84",
+        "android_client_info": {
+          "package_name": "com.yogandrn.firestore_book"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTg0P8t8omTS2qOWqgiFlecOvD3xyT678"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
